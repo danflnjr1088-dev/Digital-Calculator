@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Digital Calculator</title>
+  </head>
+  <body>
+    <div class="calculator-grid">
+      <div id="display"></div>
+      <div id="numberBtn" class="number-btn">
+        <button class="num-btn">9</button>
+        <button class="num-btn">8</button>
+        <button class="num-btn">7</button>
+        <button class="num-btn">6</button>
+        <button class="num-btn">5</button>
+        <button class="num-btn">4</button>
+        <button class="num-btn">3</button>
+        <button class="num-btn">2</button>
+        <button class="num-btn">1</button>
+        <button class="num-btn">0</button>
+        <button class="num-btn">.</button>
+      </div>
+      <div id="operatorBtns" class="operators-btn">
+        <button class="operator-btn">
+          +
+        </button>
+        <button class="operator-btn">
+          -
+        </button>
+        <button class="operator-btn">
+          ×
+        </button>
+        <button class="operator-btn">
+          ÷
+        </button>
+        <button class="operator-btn">
+          %
+        </button>
+        <button class="equal-btn">
+          =
+        </button>
+      </div>
+      <div id="clearBtn" class="clear-btns">
+        <button onclick="document.getElementById('display').innerText= ''" class="clear-btn">AC</button>
+        <button onclick="let d = document.getElementById('display'); d.innerText = d.innerText.slice(0, -1)" class="clear-btn">DEL</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
